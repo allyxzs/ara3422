@@ -1,0 +1,33 @@
+{
+ "n": 3422,
+ "name": "Beans & Peas Sowing Calendar",
+ "function": "turns a sowing day for bean rows into germination, harvest and succession dates",
+ "palette": "#22c55e",
+ "layout": "bench",
+ "port": 34220,
+ "defaults": [
+  60.0,
+  7.0,
+  60.0,
+  14.0
+ ],
+ "result": [
+  67.0,
+  120.0,
+  74.0,
+  53.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 100 #22c55e26 60 48 28 92 16 #22c55e96 58 70 94 30 100Z\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"7\"/><circle cx=\"48\" cy=\"76\" r=\"9\" fill=\"#22c55e\"/><circle cx=\"64\" cy=\"54\" r=\"9\" fill=\"#22c55e\" opacity=\".7\"/><circle cx=\"80\" cy=\"34\" r=\"9\" fill=\"#22c55e\" opacity=\".45\"/></svg>"
+}
